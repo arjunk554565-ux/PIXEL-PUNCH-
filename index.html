@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixel Punch — We Make Local Brands Go Viral</title>
+  <meta name="description" content="Pixel Punch helps hotels, restaurants and local brands get more customers with viral reels, cinematic shoots, UGC ads and Instagram management." />
+  <meta name="theme-color" content="#0A0A0A" />
+  <meta property="og:title" content="Pixel Punch — We Make Local Brands Go Viral" />
+  <meta property="og:description" content="Viral Reels. Cinematic Shoots. Instagram Management. Book a free meeting on WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23FF2D20'/%3E%3Cpath d='M9 9h10v5h-5v5H9V9Zm12 0h10v10h-5v-5h-5V9ZM9 20h10v11h-5v-6H9v-5Zm12 1h10v10h-5v-5h-5v-5Z' fill='%230A0A0A'/%3E%3Crect x='17' y='17' width='6' height='6' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: '#0A0A0A', punch: '#FF2D20', card: '#111112' },
+          fontFamily: { display: ['Poppins', 'sans-serif'], body: ['Inter', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root { --punch: #FF2D20; --ink: #0A0A0A; --line: rgba(255,255,255,.08); }
+    * { -webkit-tap-highlight-color: transparent; }
+    html { background: var(--ink); }
+    body { margin: 0; overflow-x: clip; background: var(--ink); color: #fff; font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    body::before { content: ""; position: fixed; inset: 0; z-index: 60; pointer-events: none; opacity: .035; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+    ::selection { background: var(--punch); color: #fff; }
+    ::-webkit-scrollbar { width: 9px; }
+    ::-webkit-scrollbar-track { background: #070707; }
+    ::-webkit-scrollbar-thumb { background: #2b2b2e; border-radius: 99px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--punch); }
+    .font-display { font-family: 'Poppins', sans-serif; }
+    .section-pad { padding-top: clamp(5rem, 9vw, 8.5rem); padding-bottom: clamp(5rem, 9vw, 8.5rem); }
+    .wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-inline: 1.25rem; }
+    @media (min-width: 640px) { .wrap { padding-inline: 2rem; } }
+    .eyebrow { display: inline-flex; align-items: center; gap: .65rem; font-size: 11px; font-weight: 600; line-height: 1; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.52); }
+    .section-title { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: clamp(2.25rem, 4.4vw, 4rem); line-height: 1.02; letter-spacing: -.045em; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; border-radius: 999px; padding: 1.08rem 1.55rem; font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 600; line-height: 1; white-space: nowrap; transition: transform .3s cubic-bezier(.2,.7,.2,1), background-color .3s, border-color .3s, box-shadow .3s, color .3s; }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--punch); color: #fff; box-shadow: 0 16px 40px -14px rgba(255,45,32,.7); }
+    .btn-primary:hover { background: #ff4438; box-shadow: 0 22px 50px -14px rgba(255,45,32,.85); }
+    .btn-light { background: #fff; color: #0A0A0A; }
+    .btn-light:hover { background: #ececec; }
+    .btn-outline { border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.025); color: #fff; }
+    .btn-outline:hover { border-color: rgba(255,45,32,.65); background: rgba(255,45,32,.1); }
+    .btn-sm { padding: .85rem 1.15rem; font-size: 13px; }
+    .btn-block { width: 100%; }
+    :where(a, button, video):focus-visible { outline: 2px solid var(--punch); outline-offset: 3px; }
+    [id] { scroll-margin-top: 92px; }
+    .skip-link { position: fixed; left: 1rem; top: -5rem; z-index: 200; background: #fff; color: #0A0A0A; padding: .7rem 1rem; border-radius: 10px; font-weight: 600; transition: top .2s; }
+    .skip-link:focus { top: 1rem; }
+    body.menu-open, body.modal-open { overflow: hidden; }
+
+    /* Lenis */
+    html.lenis, html.lenis body { height: auto; }
+    .lenis.lenis-smooth { scroll-behavior: auto !important; }
+    .lenis.lenis-stopped { overflow: hidden; }
+
+    /* Navbar */
+    #navbar { border-bottom: 1px solid transparent; transition: background-color .35s, border-color .35s, backdrop-filter .35s; }
+    #navbar.is-scrolled { background: rgba(10,10,10,.84); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); border-bottom-color: var(--line); }
+    .nav-link { position: relative; padding: 8px 0; font-size: 14px; font-weight: 500; color: rgba(255,255,255,.64); transition: color .25s; }
+    .nav-link::after { content: ""; position: absolute; left: 0; bottom: 2px; width: 100%; height: 1.5px; background: var(--punch); transform: scaleX(0); transform-origin: right; transition: transform .3s ease; }
+    .nav-link:hover, .nav-link.is-active { color: #fff; }
+    .nav-link:hover::after, .nav-link.is-active::after { transform: scaleX(1); transform-origin: left; }
+    #mobileMenu { position: fixed; inset: 0; z-index: 95; display: flex; flex-direction: column; overflow-y: auto; background: #0A0A0A; padding: 1.25rem 1.25rem 2rem; opacity: 0; visibility: hidden; transition: opacity .35s, visibility .35s; }
+    #mobileMenu.is-open { opacity: 1; visibility: visible; }
+    .mobile-link { display: flex; align-items: center; justify-content: space-between; padding: .95rem 0; border-bottom: 1px solid var(--line); font-family: 'Poppins', sans-serif; font-size: clamp(1.8rem, 8vw, 2.5rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.15; color: #fff; }
+    .mobile-link svg { width: 22px; height: 22px; color: var(--punch); }
+
+    /* Hero */
+    .hero { position: relative; isolation: isolate; overflow: hidden; }
+    .hero-bg-grid { background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px); background-size: 72px 72px; -webkit-mask-image: radial-gradient(ellipse 78% 72% at 62% 36%, #000 18%, transparent 76%); mask-image: radial-gradient(ellipse 78% 72% at 62% 36%, #000 18%, transparent 76%); }
+    .hero-title { font-family: 'Poppins', sans-serif; font-weight: 800; line-height: .9; letter-spacing: -.06em; }
+    .hero-title-soft { display: block; margin-bottom: 1rem; font-size: clamp(1.3rem, 2.1vw, 1.85rem); font-weight: 600; line-height: 1.15; letter-spacing: -.035em; color: rgba(255,255,255,.4); }
+    .hero-line-outer { display: block; overflow: hidden; padding-bottom: .045em; margin-bottom: -.01em; }
+    .hero-line { display: block; font-size: clamp(3.35rem, 6.1vw, 5.75rem); line-height: .94; }
+    .hero-sub { margin-top: 1.55rem; max-width: 34rem; font-size: clamp(1rem, 1.15vw, 1.1rem); line-height: 1.75; color: rgba(255,255,255,.6); }
+    .avatar { display: grid; place-items: center; width: 36px; height: 36px; margin-left: -9px; border-radius: 50%; border: 2px solid #0A0A0A; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 700; color: #fff; }
+    .avatar:first-child { margin-left: 0; }
+
+    /* Laptop mockup */
+    .laptop-wrap { container-type: inline-size; }
+    .laptop { position: relative; width: 100%; }
+    .laptop-lid { position: relative; padding: 1.25cqw 1.25cqw 1.6cqw; border-radius: 2.8cqw 2.8cqw .9cqw .9cqw; border: 1px solid rgba(255,255,255,.14); background: linear-gradient(145deg, #3b3b3f 0%, #1b1b1e 36%, #0b0b0c 100%); box-shadow: 0 30px 70px -24px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.18); }
+    .laptop-cam { position: absolute; top: .5cqw; left: 50%; width: .5cqw; height: .5cqw; min-width: 4px; min-height: 4px; border-radius: 50%; background: #1f2937; box-shadow: inset 0 0 0 1px rgba(255,255,255,.15); transform: translateX(-50%); }
+    .laptop-screen { position: relative; overflow: hidden; aspect-ratio: 16 / 10; container-type: inline-size; border-radius: 1.7cqw 1.7cqw .5cqw .5cqw; background: #0b0b0c; box-shadow: inset 0 0 0 1px rgba(255,255,255,.05); }
+    .laptop-screen::after { content: ""; position: absolute; inset: 0; z-index: 6; pointer-events: none; background: linear-gradient(116deg, rgba(255,255,255,.075) 0%, rgba(255,255,255,0) 28%, rgba(255,255,255,0) 72%, rgba(255,255,255,.03) 100%); }
+    .laptop-base { position: relative; height: clamp(9px, 2.3cqw, 15px); margin: 0 -5.2%; border-radius: .3cqw .3cqw 1.4cqw 1.4cqw; background: linear-gradient(180deg, #4a4a4f 0%, #2a2a2e 30%, #131315 100%); box-shadow: 0 24px 40px -14px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.22); }
+    .laptop-notch { position: absolute; left: 50%; top: 0; width: 13%; height: 46%; transform: translateX(-50%); border-radius: 0 0 1cqw 1cqw; background: #0e0e10; }
+    .float-chip { position: absolute; z-index: 20; display: none; align-items: center; gap: .65rem; padding: .7rem .9rem; border-radius: 16px; border: 1px solid rgba(255,255,255,.15); background: rgba(18,18,21,.86); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: 0 24px 50px -12px rgba(0,0,0,.7); }
+    .chip-a { top: -7%; left: -11%; }
+    .chip-b { right: -7%; bottom: 2%; }
+    @media (min-width: 1180px) { .float-chip { display: flex; } }
+
+    .dash { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; background: #0b0b0c; color: #fff; font-family: 'Inter', sans-serif; font-size: 1.55cqw; line-height: 1.35; }
+    .dash-top { display: flex; flex-shrink: 0; align-items: center; justify-content: space-between; height: 3em; padding: 0 1.3em; border-bottom: 1px solid rgba(255,255,255,.06); background: #0d0d0f; }
+    .dash-dot { display: inline-block; width: .62em; height: .62em; border-radius: 50%; }
+    .dash-url { padding: .32em 1.6em; border-radius: 99em; border: 1px solid rgba(255,255,255,.06); background: rgba(255,255,255,.05); font-size: .76em; color: rgba(255,255,255,.42); }
+    .dash-live { display: flex; align-items: center; gap: .4em; font-size: .64em; font-weight: 700; letter-spacing: .14em; color: #7ee787; }
+    .dash-live span { width: .5em; height: .5em; border-radius: 50%; background: #7ee787; box-shadow: 0 0 0 .25em rgba(126,231,135,.15); }
+    .dash-body { display: flex; flex: 1; min-height: 0; }
+    .dash-side { display: flex; flex-shrink: 0; flex-direction: column; width: 13.4em; padding: 1.35em 1em 1.2em; border-right: 1px solid rgba(255,255,255,.06); background: #0e0e10; }
+    .dash-mini-logo { display: grid; place-items: center; width: 2.1em; height: 2.1em; border-radius: .6em; background: var(--punch); color: #0A0A0A; font-family: 'Poppins', sans-serif; font-size: .8em; font-weight: 800; }
+    .dash-nav { display: block; padding: .5em .7em; border-radius: .55em; font-size: .82em; font-weight: 500; color: rgba(255,255,255,.48); }
+    .dash-nav.is-active { background: rgba(255,45,32,.14); color: #fff; box-shadow: inset 2px 0 0 var(--punch); }
+    .dash-side-card { margin-top: auto; padding: .75em; border-radius: .75em; border: 1px solid rgba(255,45,32,.25); background: linear-gradient(145deg, rgba(255,45,32,.18), rgba(255,45,32,.03)); }
+    .dash-side-card span { display: block; font-size: .68em; color: rgba(255,255,255,.5); }
+    .dash-side-card strong { display: block; margin-top: .15em; font-family: 'Poppins', sans-serif; font-size: .82em; font-weight: 600; }
+    .dash-side-card i { display: block; height: .3em; margin-top: .55em; overflow: hidden; border-radius: 99em; background: rgba(255,255,255,.1); }
+    .dash-side-card b { display: block; width: 78%; height: 100%; border-radius: 99em; background: var(--punch); }
+    .dash-main { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: .8em; padding: 1.15em 1.45em 1.25em; }
+    .dash-kicker { font-size: .68em; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.4); }
+    .dash-title { margin-top: .1em; font-family: 'Poppins', sans-serif; font-size: 1.55em; font-weight: 800; line-height: 1.05; letter-spacing: -.04em; white-space: nowrap; }
+    .dash-title span { color: var(--punch); }
+    .dash-date { flex-shrink: 0; padding: .38em .8em; border-radius: 99em; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.035); font-size: .68em; color: rgba(255,255,255,.5); }
+    .dash-stats { display: grid; grid-template-columns: 1fr 1fr; gap: .55em; }
+    .dstat { padding: .65em .8em .7em; border-radius: .8em; border: 1px solid rgba(255,255,255,.07); background: linear-gradient(150deg, #151517, #101012); }
+    .dstat-label { font-size: .74em; font-weight: 500; color: rgba(255,255,255,.5); }
+    .dstat-num { margin-top: .12em; font-family: 'Poppins', sans-serif; font-size: 1.85em; font-weight: 800; line-height: 1; letter-spacing: -.045em; }
+    .dstat-foot { margin-top: .28em; font-size: .64em; font-weight: 500; color: rgba(255,255,255,.42); }
+    .dstat-red { border-color: transparent; background: linear-gradient(135deg, #ff4a38 0%, #FF2D20 42%, #cc1f14 100%); color: #0A0A0A; }
+    .dstat-red .dstat-label, .dstat-red .dstat-foot { color: rgba(10,10,10,.68); }
+    .dash-bottom { display: grid; grid-template-columns: 1.55fr 1fr; gap: .55em; margin-top: auto; }
+    .dash-chart, .dash-viral { padding: .65em .8em .7em; border-radius: .8em; border: 1px solid rgba(255,255,255,.07); background: #101012; }
+    .dash-card-title { font-size: .74em; font-weight: 600; color: rgba(255,255,255,.72); }
+    .dash-growth { font-size: .68em; font-weight: 700; color: #7ee787; }
+    .dash-axis { display: flex; justify-content: space-between; margin-top: .15em; font-size: .58em; color: rgba(255,255,255,.3); }
+    .dash-thumb { display: grid; flex-shrink: 0; place-items: center; width: 2.5em; height: 2.5em; border-radius: .6em; background: linear-gradient(135deg, #FF2D20, #5b120d); color: #fff; }
+    .dash-thumb svg { width: 1em; height: 1em; }
+    .dash-viral strong { font-family: 'Poppins', sans-serif; }
+    @container (max-width: 440px) {
+      .dash { font-size: 2.15cqw; }
+      .dash-side { display: none; }
+      .dash-main { padding: 1.25em 1.4em 1.35em; }
+      .dash-url { display: none; }
+    }
+
+    /* Marquee */
+    .marquee { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #0c0c0d; padding: 1.05rem 0; }
+    .marquee-track { display: flex; width: max-content; animation: marquee 32s linear infinite; will-change: transform; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    .marquee-group { display: flex; align-items: center; gap: 1.9rem; padding-right: 1.9rem; }
+    .marquee-item { font-family: 'Poppins', sans-serif; font-size: clamp(.76rem, 1vw, .88rem); font-weight: 600; line-height: 1; letter-spacing: .18em; text-transform: uppercase; white-space: nowrap; color: rgba(255,255,255,.88); }
+    .marquee-sep { font-size: 1rem; line-height: 1; color: var(--punch); }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* Trust bar */
+    .trust-logo { font-family: 'Poppins', sans-serif; line-height: 1; white-space: nowrap; color: rgba(255,255,255,.5); transition: color .3s; }
+    .trust-logo:hover { color: #fff; }
+    .logo-hotel { font-size: clamp(1rem, 1.4vw, 1.22rem); font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    .logo-cafe { font-size: clamp(1.35rem, 1.9vw, 1.65rem); font-weight: 600; font-style: italic; letter-spacing: -.04em; }
+    .logo-restaurant { font-size: clamp(.9rem, 1.3vw, 1.08rem); font-weight: 500; letter-spacing: .3em; text-transform: uppercase; }
+    .logo-salon { font-size: clamp(1.3rem, 1.8vw, 1.55rem); font-weight: 900; letter-spacing: -.05em; text-transform: uppercase; }
+    .logo-boutique { font-size: clamp(.86rem, 1.2vw, 1rem); font-weight: 600; letter-spacing: .36em; text-transform: uppercase; }
+
+    /* Results */
+    .result-card { position: relative; display: flex; flex-direction: column; min-height: clamp(255px, 23vw, 315px); overflow: hidden; padding: clamp(1.4rem, 2.3vw, 2.15rem); border-radius: 26px; border: 1px solid var(--line); background: linear-gradient(155deg, #151517, #0e0e10); transition: transform .35s, border-color .35s; }
+    .result-card:hover { transform: translateY(-4px); border-color: rgba(255,45,32,.38); }
+    .result-featured { border-color: rgba(255,255,255,.18); background: radial-gradient(125% 125% at 88% 8%, #ff6a55 0%, #FF2D20 36%, #c31c11 100%); color: #0A0A0A; }
+    .result-featured:hover { border-color: rgba(255,255,255,.5); }
+    .result-tag { font-size: 11px; font-weight: 600; line-height: 1; letter-spacing: .18em; text-transform: uppercase; }
+    .result-num { font-family: 'Poppins', sans-serif; font-size: clamp(3.9rem, 7.4vw, 6.9rem); font-weight: 800; line-height: .82; letter-spacing: -.065em; font-variant-numeric: tabular-nums; }
+    .result-label { font-family: 'Poppins', sans-serif; font-size: clamp(1.1rem, 1.5vw, 1.32rem); font-weight: 600; line-height: 1.28; letter-spacing: -.02em; }
+    .result-desc { margin-top: .45rem; font-size: .84rem; line-height: 1.55; color: rgba(255,255,255,.48); }
+    .result-featured .result-desc { color: rgba(10,10,10,.68); }
+    .result-orb { position: absolute; right: -3.5rem; bottom: -4.5rem; width: 15rem; height: 15rem; border-radius: 50%; border: 2rem solid rgba(0,0,0,.08); pointer-events: none; }
+    .result-glow { position: absolute; right: -4rem; top: -4rem; width: 13rem; height: 13rem; border-radius: 50%; background: rgba(255,45,32,.16); filter: blur(45px); pointer-events: none; }
+    .result-thumb { width: 86px; height: 86px; flex-shrink: 0; overflow: hidden; border-radius: 16px; border: 1px solid rgba(255,255,255,.14); background: #1a1a1d; }
+    @media (min-width: 640px) { .result-thumb { width: 118px; height: 118px; } }
+
+    /* Before / after */
+    .ba-panel { position: relative; margin-top: 1.25rem; overflow: hidden; padding: clamp(1.15rem, 2.5vw, 2.1rem); border-radius: 28px; border: 1px solid var(--line); background: linear-gradient(150deg, #111113, #0c0c0d); }
+    .ba-panel::before { content: ""; position: absolute; right: -6rem; top: -8rem; width: 22rem; height: 22rem; border-radius: 50%; background: rgba(255,45,32,.14); filter: blur(70px); pointer-events: none; }
+    .ba-box { position: relative; height: 100%; padding: clamp(1.2rem, 2.2vw, 1.9rem); border-radius: 20px; }
+    .ba-before { border: 1px solid var(--line); background: #0c0c0d; }
+    .ba-after { border: 1px solid rgba(255,45,32,.42); background: radial-gradient(120% 140% at 100% 0%, rgba(255,45,32,.26), rgba(255,45,32,.04) 55%, transparent 80%); }
+    .ba-label { font-family: 'Poppins', sans-serif; font-size: 12px; font-weight: 600; line-height: 1.2; letter-spacing: .01em; color: rgba(255,255,255,.5); }
+    .ba-after .ba-label { color: var(--punch); }
+    .ba-num { margin-top: .85rem; font-family: 'Poppins', sans-serif; font-size: clamp(2.6rem, 5.2vw, 4.8rem); font-weight: 800; line-height: .9; letter-spacing: -.055em; }
+    .ba-before .ba-num { color: rgba(255,255,255,.36); }
+    .ba-bar { height: 8px; margin-top: 1.25rem; overflow: hidden; border-radius: 99px; background: rgba(255,255,255,.08); }
+    .ba-fill { display: block; height: 100%; border-radius: 99px; transform-origin: left center; }
+    .ba-before .ba-fill { width: 2.5%; background: #5b5b60; }
+    .ba-after .ba-fill { width: 100%; background: linear-gradient(90deg, #FF2D20, #ff8169); box-shadow: 0 0 24px rgba(255,45,32,.65); }
+    .ba-arrow { display: grid; place-items: center; width: 46px; height: 46px; margin: .75rem auto; border-radius: 50%; border: 1px solid rgba(255,45,32,.5); background: rgba(255,45,32,.12); color: var(--punch); transform: rotate(90deg); }
+    @media (min-width: 768px) { .ba-arrow { margin: 0; transform: none; } }
+    .ba-arrow svg { width: 20px; height: 20px; }
+
+    /* Services */
+    .service-card { position: relative; display: flex; flex-direction: column; overflow: hidden; padding: clamp(1.35rem, 2vw, 1.85rem); border-radius: 24px; border: 1px solid var(--line); background: linear-gradient(158deg, rgba(255,255,255,.04), rgba(255,255,255,.014)); transition: transform .35s, border-color .35s; }
+    .service-card::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .35s; background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(255,45,32,.13), transparent 46%); }
+    .service-card:hover { transform: translateY(-6px); border-color: rgba(255,45,32,.42); }
+    .service-card:hover::before { opacity: 1; }
+    .service-icon { position: relative; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; border: 1px solid rgba(255,45,32,.26); background: rgba(255,45,32,.12); color: var(--punch); transition: background-color .3s, color .3s, transform .3s; }
+    .service-card:hover .service-icon { background: var(--punch); color: #fff; transform: rotate(-4deg) scale(1.04); }
+    .service-icon svg { width: 24px; height: 24px; }
+    .service-title { margin-top: 1.35rem; font-family: 'Poppins', sans-serif; font-size: 1.28rem; font-weight: 600; line-height: 1.25; letter-spacing: -.025em; }
+    .service-desc { margin-top: .6rem; font-size: .92rem; line-height: 1.65; color: rgba(255,255,255,.54); }
+    .service-foot { margin-top: auto; padding-top: 1.4rem; }
+    .service-rule { height: 1px; margin-bottom: 1.1rem; background: var(--line); }
+    .service-price { font-family: 'Poppins', sans-serif; font-size: 1.38rem; font-weight: 700; line-height: 1.1; letter-spacing: -.03em; }
+    .service-price small { font-family: 'Inter', sans-serif; font-size: .74rem; font-weight: 500; letter-spacing: 0; color: rgba(255,255,255,.42); }
+
+    /* Work */
+    .work-card { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 24px; border: 1px solid rgba(255,255,255,.09); background: #101011; }
+    .work-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2,.7,.2,1), filter .5s; }
+    .work-card:hover img { transform: scale(1.07); filter: saturate(1.08) brightness(1.03); }
+    .work-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,5,5,.96) 0%, rgba(5,5,5,.5) 34%, rgba(5,5,5,.04) 64%, rgba(5,5,5,.3) 100%); }
+    .work-tag { display: inline-flex; align-items: center; padding: .48rem .7rem; border-radius: 99px; border: 1px solid rgba(255,255,255,.16); background: rgba(10,10,10,.55); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); font-size: 10px; font-weight: 600; line-height: 1; letter-spacing: .13em; text-transform: uppercase; color: #fff; }
+    .work-result { display: inline-flex; align-items: center; padding: .48rem .75rem; border-radius: 99px; background: var(--punch); color: #fff; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 600; line-height: 1; white-space: nowrap; box-shadow: 0 10px 26px -10px rgba(255,45,32,.8); }
+    .work-content { position: absolute; inset-inline: 0; bottom: 0; padding: clamp(1.05rem, 2vw, 1.5rem); }
+    .work-name { margin-top: .35rem; font-family: 'Poppins', sans-serif; font-size: clamp(1.25rem, 1.8vw, 1.55rem); font-weight: 600; line-height: 1.15; letter-spacing: -.03em; }
+    .work-cat { font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.55); }
+    .work-card::after { content: ""; position: absolute; left: 0; bottom: 0; z-index: 4; width: 100%; height: 3px; background: var(--punch); transform: scaleX(0); transform-origin: left; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+    .work-card:hover::after { transform: scaleX(1); }
+
+    /* Reels */
+    .reel-card { position: relative; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 20px; border: 1px solid rgba(255,255,255,.1); background: #101011; isolation: isolate; transition: border-color .3s, box-shadow .3s; }
+    .reel-card:hover { border-color: rgba(255,45,32,.65); box-shadow: 0 26px 60px -26px rgba(255,45,32,.55); }
+    .reel-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.96) brightness(.9); transition: transform .9s cubic-bezier(.2,.7,.2,1), filter .5s; }
+    .reel-card:hover .reel-video, .reel-card.is-playing .reel-video { transform: scale(1.045); filter: saturate(1.06) brightness(1); }
+    .reel-shade { position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(to top, rgba(4,4,4,.97) 0%, rgba(4,4,4,.62) 27%, rgba(4,4,4,.04) 56%, rgba(4,4,4,.38) 100%); }
+    .reel-top { position: absolute; inset-inline: 0; top: 0; z-index: 4; display: flex; align-items: center; justify-content: space-between; padding: .75rem; pointer-events: none; }
+    .reel-badge { display: inline-flex; align-items: center; gap: .35rem; padding: .34rem .52rem; border-radius: 99px; border: 1px solid rgba(255,255,255,.18); background: rgba(8,8,8,.55); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-size: 9px; font-weight: 600; line-height: 1; letter-spacing: .1em; text-transform: uppercase; color: #fff; }
+    .reel-center { position: absolute; left: 50%; top: 43%; z-index: 5; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(255,255,255,.42); background: rgba(255,255,255,.15); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; transform: translate(-50%, -50%); pointer-events: none; transition: opacity .3s, transform .4s, background-color .3s, border-color .3s; }
+    .reel-center svg { width: 19px; height: 19px; margin-left: 2px; }
+    .reel-card:hover .reel-center, .reel-card.is-playing .reel-center { opacity: 0; transform: translate(-50%, -50%) scale(.8); }
+    .reel-card:hover .reel-center { background: var(--punch); border-color: var(--punch); }
+    .reel-bottom { position: absolute; inset-inline: 0; bottom: 0; z-index: 6; padding: .85rem; pointer-events: none; }
+    .reel-views { display: flex; align-items: center; gap: .35rem; margin-bottom: .35rem; font-size: 10px; font-weight: 600; line-height: 1; letter-spacing: .02em; color: #ff7b6f; }
+    .reel-views::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--punch); box-shadow: 0 0 0 3px rgba(255,45,32,.2); }
+    .reel-title { font-family: 'Poppins', sans-serif; font-size: clamp(.98rem, 1.25vw, 1.12rem); font-weight: 600; line-height: 1.18; letter-spacing: -.02em; }
+    .reel-watch { display: inline-flex; align-items: center; gap: .4rem; margin-top: .65rem; padding: .46rem .62rem; border-radius: 99px; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.09); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-family: 'Poppins', sans-serif; font-size: 10px; font-weight: 600; line-height: 1; transition: background-color .3s, border-color .3s; }
+    .reel-watch svg { width: 11px; height: 11px; }
+    .reel-card:hover .reel-watch { background: var(--punch); border-color: var(--punch); }
+    .reel-trigger { position: absolute; inset: 0; z-index: 8; width: 100%; height: 100%; border: 0; background: transparent; cursor: pointer; }
+    .reel-card:has(.reel-trigger:focus-visible) { outline: 2px solid var(--punch); outline-offset: 4px; }
+    .reel-trigger:focus-visible { outline: none; }
+
+    /* Reel modal */
+    #reelModal { position: fixed; inset: 0; z-index: 120; display: none; align-items: center; justify-content: center; padding: 1.25rem; }
+    #reelModal.is-open { display: flex; }
+    .modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+    .modal-card { position: relative; z-index: 2; display: flex; max-height: 94vh; flex-direction: column; animation: modalIn .38s cubic-bezier(.2,.8,.2,1) both; }
+    .modal-screen { position: relative; height: min(76vh, 660px); aspect-ratio: 9 / 16; max-width: 86vw; overflow: hidden; border-radius: 22px; border: 1px solid rgba(255,255,255,.14); background: #000; box-shadow: 0 40px 100px -20px rgba(0,0,0,.9), 0 0 80px -30px rgba(255,45,32,.5); }
+    .modal-screen video { width: 100%; height: 100%; object-fit: cover; background: #000; }
+    .modal-close { position: absolute; right: .75rem; top: .75rem; z-index: 5; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2); background: rgba(10,10,10,.72); color: #fff; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transition: background-color .25s, transform .25s; }
+    .modal-close:hover { background: var(--punch); transform: rotate(90deg); }
+    .modal-close svg { width: 18px; height: 18px; }
+    @keyframes modalIn { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: none; } }
+
+    /* Steps */
+    .steps-grid { position: relative; }
+    .steps-line { position: absolute; left: 10%; right: 10%; top: 27px; z-index: 0; height: 1px; display: none; background: linear-gradient(90deg, transparent, rgba(255,45,32,.55) 12%, rgba(255,45,32,.55) 88%, transparent); }
+    @media (min-width: 1024px) { .steps-line { display: block; } }
+    .step-card { position: relative; z-index: 1; display: flex; height: 100%; flex-direction: column; }
+    .step-num { position: relative; z-index: 2; display: grid; place-items: center; width: 54px; height: 54px; margin-left: 1.4rem; margin-bottom: -27px; border-radius: 50%; border: 1px solid rgba(255,45,32,.6); background: #0A0A0A; box-shadow: 0 0 0 7px #0A0A0A; font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 700; color: var(--punch); }
+    .step-body { flex: 1; padding: 3.1rem 1.5rem 1.65rem; border-radius: 24px; border: 1px solid var(--line); background: linear-gradient(160deg, rgba(255,255,255,.04), rgba(255,255,255,.012)); transition: transform .3s, border-color .3s; }
+    .step-card:hover .step-body { transform: translateY(-5px); border-color: rgba(255,45,32,.4); }
+    .step-title { font-family: 'Poppins', sans-serif; font-size: 1.22rem; font-weight: 600; line-height: 1.25; letter-spacing: -.025em; }
+    .step-desc { margin-top: .6rem; font-size: .9rem; line-height: 1.65; color: rgba(255,255,255,.52); }
+
+    /* Pricing */
+    .price-card { position: relative; display: flex; height: 100%; flex-direction: column; padding: clamp(1.5rem, 2.3vw, 2.2rem); border-radius: 28px; border: 1px solid rgba(255,255,255,.09); background: linear-gradient(160deg, #131315, #0d0d0f); transition: transform .35s, border-color .35s, box-shadow .35s; }
+    .price-card:hover { transform: translateY(-6px); border-color: rgba(255,255,255,.24); }
+    .price-card.is-popular { border-color: rgba(255,45,32,.72); background: radial-gradient(120% 85% at 50% 0%, rgba(255,45,32,.24) 0%, rgba(22,13,12,.96) 46%, #0d0d0f 100%); box-shadow: 0 36px 80px -36px rgba(255,45,32,.6); }
+    @media (min-width: 1024px) { .price-card.is-popular { transform: translateY(-18px); } .price-card.is-popular:hover { transform: translateY(-24px); } }
+    .price-badge { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); padding: .46rem .85rem; border-radius: 99px; background: var(--punch); color: #fff; font-family: 'Poppins', sans-serif; font-size: 10px; font-weight: 700; line-height: 1; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 12px 30px -8px rgba(255,45,32,.8); }
+    .price-amount { font-family: 'Poppins', sans-serif; font-size: clamp(2.5rem, 3.6vw, 3.35rem); font-weight: 700; line-height: 1; letter-spacing: -.055em; }
+    .price-period { font-family: 'Inter', sans-serif; font-size: .82rem; font-weight: 500; letter-spacing: 0; color: rgba(255,255,255,.42); }
+    .price-feature { display: flex; align-items: flex-start; gap: .7rem; font-size: .95rem; line-height: 1.45; color: rgba(255,255,255,.8); }
+    .price-check { display: grid; flex-shrink: 0; place-items: center; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; background: rgba(255,45,32,.15); color: var(--punch); }
+    .price-check svg { width: 12px; height: 12px; }
+
+    /* Testimonial */
+    .testimonial-card { position: relative; overflow: hidden; padding: clamp(1.7rem, 5vw, 4.4rem); border-radius: 32px; border: 1px solid rgba(255,255,255,.09); background: linear-gradient(150deg, #141416, #0c0c0d); }
+    .testimonial-card::before { content: ""; position: absolute; left: -8rem; top: -10rem; width: 28rem; height: 28rem; border-radius: 50%; background: rgba(255,45,32,.16); filter: blur(80px); pointer-events: none; }
+    .testimonial-mark { position: absolute; right: clamp(1rem, 4vw, 3.2rem); top: -.2em; font-family: 'Poppins', sans-serif; font-size: clamp(9rem, 18vw, 16rem); font-weight: 800; line-height: 1; color: rgba(255,45,32,.13); pointer-events: none; user-select: none; }
+    .testimonial-quote { position: relative; z-index: 1; max-width: 54rem; font-family: 'Poppins', sans-serif; font-size: clamp(1.35rem, 2.75vw, 2.45rem); font-weight: 600; line-height: 1.36; letter-spacing: -.03em; }
+
+    /* Final CTA + footer */
+    .cta-panel { position: relative; overflow: hidden; padding: clamp(3rem, 8vw, 7rem) clamp(1.25rem, 5vw, 4rem); border-radius: clamp(24px, 4vw, 40px); border: 1px solid rgba(255,45,32,.26); background: radial-gradient(95% 120% at 50% 112%, rgba(255,45,32,.48) 0%, rgba(255,45,32,.11) 38%, rgba(16,16,18,1) 72%); text-align: center; }
+    .cta-panel::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px); background-size: 64px 64px; -webkit-mask-image: radial-gradient(ellipse at center, #000 15%, transparent 72%); mask-image: radial-gradient(ellipse at center, #000 15%, transparent 72%); }
+    .cta-title { font-family: 'Poppins', sans-serif; font-size: clamp(2.2rem, 5.1vw, 4.9rem); font-weight: 800; line-height: 1.02; letter-spacing: -.055em; }
+    .text-gradient-punch { background: linear-gradient(100deg, #FF2D20 10%, #ff8a6b 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .footer-link { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,.5); transition: color .25s; }
+    .footer-link:hover { color: var(--punch); }
+    .social-btn { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.13); color: rgba(255,255,255,.72); transition: background-color .25s, border-color .25s, color .25s, transform .25s; }
+    .social-btn:hover { background: var(--punch); border-color: var(--punch); color: #fff; transform: translateY(-3px); }
+    .social-btn svg { width: 18px; height: 18px; }
+
+    /* Floating WhatsApp */
+    .wa-float { position: fixed; right: clamp(1rem, 2.2vw, 1.75rem); bottom: clamp(1rem, 2.2vw, 1.75rem); z-index: 85; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff; box-shadow: 0 16px 38px -8px rgba(37,211,102,.55); transition: transform .3s, box-shadow .3s; }
+    .wa-float:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 22px 46px -8px rgba(37,211,102,.7); }
+    .wa-float::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(37,211,102,.6); animation: waPulse 2.2s ease-out infinite; pointer-events: none; }
+    .wa-float svg { width: 30px; height: 30px; }
+    .wa-label { position: absolute; right: calc(100% + 12px); top: 50%; padding: .5rem .75rem; border-radius: 10px; background: #fff; color: #0A0A0A; font-family: 'Poppins', sans-serif; font-size: 12px; font-weight: 600; line-height: 1.2; white-space: nowrap; opacity: 0; pointer-events: none; transform: translateY(-50%) translateX(6px); transition: opacity .25s, transform .25s; box-shadow: 0 10px 26px rgba(0,0,0,.35); }
+    .wa-float:hover .wa-label, .wa-float:focus-visible .wa-label { opacity: 1; transform: translateY(-50%) translateX(0); }
+    @keyframes waPulse { 0% { transform: scale(1); opacity: .85; } 100% { transform: scale(1.6); opacity: 0; } }
+
+    @media (max-width: 639px) { .wa-float { width: 54px; height: 54px; } .wa-float svg { width: 27px; height: 27px; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      .marquee-track { animation: none; }
+    }
+    /* end custom css */
+  </style>
+</head>
+<body class="bg-ink font-body text-white antialiased">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></g></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5-13-7.5Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h2.5l1.5-2h8l1.5 2H20a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></g></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></g></symbol>
+    <symbol id="i-ugc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20c.3-3.2 3-5.3 6.2-5.3 1.5 0 2.9.4 4 1.2"/><path d="m16 14 5 3-5 3v-6Z" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-reel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-social" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l3.5 4V6L6 10H4a1 1 0 0 0-1 1Z"/><path d="M13 8.5a5 5 0 0 1 0 7M16 6a8.5 8.5 0 0 1 0 12"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></g></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></g></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-yt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8Z"/></g><path fill="currentColor" d="m10 15 5-3-5-3v6Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></g></symbol>
+  </svg>
+  <!-- NAVBAR -->
+  <header id="navbar" class="fixed inset-x-0 top-0 z-[80]">
+    <div class="wrap flex h-[72px] items-center justify-between gap-4 md:h-[78px]">
+      <a href="#home" class="group inline-flex shrink-0 items-center gap-2.5" aria-label="Pixel Punch home">
+        <svg class="h-9 w-9 shrink-0 transition-transform duration-300 group-hover:-rotate-6" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#FF2D20"/><path d="M9 9h10v5h-5v5H9V9Zm12 0h10v10h-5v-5h-5V9ZM9 20h10v11h-5v-6H9v-5Zm12 1h10v10h-5v-5h-5v-5Z" fill="#0A0A0A"/><rect x="17" y="17" width="6" height="6" fill="#fff"/></svg>
+        <span class="font-display text-[18px] font-extrabold leading-none tracking-[-0.035em] text-white sm:text-[20px]">PIXEL <span class="text-punch">PUNCH</span></span>
+      </a>
+      <nav class="hidden items-center gap-7 lg:flex xl:gap-8" aria-label="Primary">
+        <a class="nav-link" href="#results" data-nav="results">Results</a>
+        <a class="nav-link" href="#services" data-nav="services">Services</a>
+        <a class="nav-link" href="#work" data-nav="work">Work</a>
+        <a class="nav-link" href="#videos" data-nav="videos">Videos</a>
+        <a class="nav-link" href="#pricing" data-nav="pricing">Pricing</a>
+        <a class="nav-link" href="#contact" data-nav="contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm hidden md:inline-flex">Book Free Meeting <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <button id="menuBtn" type="button" class="grid h-11 w-11 place-items-center rounded-full border border-white/15 bg-white/[0.03] text-white transition-colors hover:border-punch hover:bg-punch lg:hidden" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Site menu">
+    <div class="flex items-center justify-between">
+      <a href="#home" class="inline-flex items-center gap-2.5" aria-label="Pixel Punch home" data-mobile-link>
+        <svg class="h-9 w-9" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#FF2D20"/><path d="M9 9h10v5h-5v5H9V9Zm12 0h10v10h-5v-5h-5V9ZM9 20h10v11h-5v-6H9v-5Zm12 1h10v10h-5v-5h-5v-5Z" fill="#0A0A0A"/><rect x="17" y="17" width="6" height="6" fill="#fff"/></svg>
+        <span class="font-display text-[19px] font-extrabold leading-none tracking-[-0.035em] text-white">PIXEL <span class="text-punch">PUNCH</span></span>
+      </a>
+      <button id="menuClose" type="button" class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-white" aria-label="Close menu">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <nav class="mt-8 flex flex-1 flex-col justify-center" aria-label="Mobile">
+      <a class="mobile-link" href="#results" data-mobile-link>Results <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="mobile-link" href="#services" data-mobile-link>Services <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="mobile-link" href="#work" data-mobile-link>Work <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="mobile-link" href="#videos" data-mobile-link>Videos <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="mobile-link" href="#pricing" data-mobile-link>Pricing <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      <a class="mobile-link" href="#contact" data-mobile-link>Contact <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    </nav>
+    <div class="pt-6">
+      <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" data-mobile-link>
+        <svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Book Free Meeting on WhatsApp
+      </a>
+      <p class="mt-4 text-center text-xs tracking-wide text-white/40">We Make Local Brands Go Viral</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
+        <div class="hero-bg-grid absolute inset-0"></div>
+        <div class="absolute -right-44 -top-56 h-[760px] w-[760px] rounded-full bg-punch/20 blur-[140px]"></div>
+        <div class="absolute -left-52 top-1/3 h-[420px] w-[420px] rounded-full bg-white/[0.035] blur-[120px]"></div>
+        <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-ink to-transparent"></div>
+      </div>
+
+      <div class="wrap grid w-full items-center gap-14 pb-16 pt-32 sm:pt-36 lg:grid-cols-[1.05fr_0.95fr] lg:gap-8 lg:pb-24 lg:pt-40">
+        <div class="relative z-10">
+          <p class="hero-eyebrow eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>Digital Marketing Agency · India</p>
+          <h1 id="hero-title" class="hero-title mt-6">
+            <span class="hero-title-soft">We Don't Just Make Videos.</span>
+            <span class="hero-line-outer"><span class="hero-line">We Make</span></span>
+            <span class="hero-line-outer"><span class="hero-line">Businesses</span></span>
+            <span class="hero-line-outer"><span class="hero-line text-punch">Famous<span class="text-white">.</span></span></span>
+          </h1>
+          <p class="hero-sub hero-anim">Pixel Punch helps Hotels, Restaurants &amp; Local Brands get more Customers with Viral Reels, Cinematic Shoots &amp; <span class="font-semibold text-white">Instagram Management</span>.</p>
+          <div class="hero-actions hero-anim mt-8 flex flex-wrap gap-3">
+            <a href="#results" class="btn btn-light">See Our Results <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+            <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Book Free Meeting on WhatsApp</a>
+          </div>
+          <div class="hero-proof hero-anim mt-9 flex flex-wrap items-center gap-x-5 gap-y-4">
+            <div class="flex items-center" aria-hidden="true">
+              <span class="avatar" style="background:#FF2D20">H</span>
+              <span class="avatar" style="background:#7a2a22">L</span>
+              <span class="avatar" style="background:#3a3a3f">R</span>
+              <span class="avatar" style="background:#26262a">S</span>
+              <span class="avatar" style="background:#1c1c1f">+</span>
+            </div>
+            <p class="text-[13px] leading-relaxed text-white/48"><span class="font-semibold text-white/90">45+ local brands</span> trust us. <span class="mx-1 text-white/25">•</span><span class="font-semibold text-white/90">2.4M+</span> views generated.</p>
+          </div>
+        </div>
+
+        <!-- Laptop dashboard -->
+        <div class="hero-laptop relative z-10">
+          <div class="laptop-wrap relative mx-auto w-full max-w-[640px]" role="img" aria-label="Pixel Punch results dashboard: 2.4M+ views, 180% more reach, 45+ happy clients and 12 videos viral.">
+            <div class="float-chip chip-a" aria-hidden="true">
+              <span class="grid h-9 w-9 place-items-center rounded-xl bg-punch text-white"><svg class="h-4 w-4" viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+              <span><span class="block font-display text-sm font-semibold leading-none text-white">850K Views</span><span class="mt-1 block text-[11px] leading-none text-white/45">Hotel Seven B reel</span></span>
+            </div>
+            <div class="float-chip chip-b" aria-hidden="true">
+              <span class="grid h-9 w-9 place-items-center rounded-xl bg-punch/15 text-punch"><svg class="h-4 w-4" viewBox="0 0 24 24"><use href="#i-trend"/></svg></span>
+              <span><span class="block font-display text-sm font-semibold leading-none text-white">180% More Reach</span><span class="mt-1 block text-[11px] leading-none text-white/45">in the last 30 days</span></span>
+            </div>
+            <div class="laptop" aria-hidden="true">
+              <div class="laptop-lid">
+                <span class="laptop-cam"></span>
+                <div class="laptop-screen">
+                  <div class="dash">
+                    <div class="dash-top">
+                      <div class="flex items-center gap-[.45em]"><span class="dash-dot bg-[#FF5F57]"></span><span class="dash-dot bg-[#FEBC2E]"></span><span class="dash-dot bg-[#28C840]"></span></div>
+                      <div class="dash-url">pixelpunch.results</div>
+                      <div class="dash-live"><span></span>LIVE</div>
+                    </div>
+                    <div class="dash-body">
+                      <aside class="dash-side">
+                        <div class="flex items-center gap-[.55em]"><span class="dash-mini-logo">P</span><span class="font-display text-[1em] font-bold tracking-[-.03em]">PIXEL PUNCH</span></div>
+                        <div class="mt-[1.1em] flex flex-col gap-[.25em]">
+                          <span class="dash-nav is-active">Overview</span>
+                          <span class="dash-nav">Reels</span>
+                          <span class="dash-nav">Reach</span>
+                          <span class="dash-nav">Leads</span>
+                        </div>
+                        <div class="dash-side-card"><span>Growth Plan</span><strong>Active</strong><i><b></b></i></div>
+                      </aside>
+                      <div class="dash-main">
+                        <div class="flex items-start justify-between gap-[1em]">
+                          <div>
+                            <p class="dash-kicker">Overview</p>
+                            <h2 class="dash-title">PIXEL PUNCH <span>RESULTS</span></h2>
+                          </div>
+                          <span class="dash-date">Last 30 days</span>
+                        </div>
+                        <div class="dash-stats">
+                          <div class="dstat dstat-red"><p class="dstat-label">Total Views</p><p class="dstat-num">2.4M+</p><p class="dstat-foot">Views generated</p></div>
+                          <div class="dstat"><p class="dstat-label">More Reach</p><p class="dstat-num">180%</p><p class="dstat-foot">Reach growth</p></div>
+                          <div class="dstat"><p class="dstat-label">Happy Clients</p><p class="dstat-num">45+</p><p class="dstat-foot">Local businesses</p></div>
+                          <div class="dstat"><p class="dstat-label">Videos Viral</p><p class="dstat-num">12</p><p class="dstat-foot">And counting</p></div>
+                        </div>
+                        <div class="dash-bottom">
+                          <div class="dash-chart">
+                            <div class="flex items-center justify-between"><span class="dash-card-title">Views Growth</span><span class="dash-growth">+180%</span></div>
+                            <svg viewBox="0 0 320 90" preserveAspectRatio="none" class="mt-[.45em] h-[5.2em] w-full">
+                              <defs><linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF2D20" stop-opacity=".42"/><stop offset="1" stop-color="#FF2D20" stop-opacity="0"/></linearGradient></defs>
+                              <path d="M0 80 C22 78 34 70 54 72 C74 74 84 56 106 58 C128 60 140 44 162 47 C184 50 198 30 220 33 C246 36 262 14 286 16 C300 17 310 8 320 5 L320 90 L0 90 Z" fill="url(#chartFill)"/>
+                              <path d="M0 80 C22 78 34 70 54 72 C74 74 84 56 106 58 C128 60 140 44 162 47 C184 50 198 30 220 33 C246 36 262 14 286 16 C300 17 310 8 320 5" fill="none" stroke="#FF2D20" stroke-width="2.4" stroke-linecap="round"/>
+                              <circle cx="320" cy="5" r="4.5" fill="#fff" stroke="#FF2D20" stroke-width="2.5"/>
+                            </svg>
+                            <div class="dash-axis"><span>Week 1</span><span>Week 2</span><span>Week 3</span><span>Week 4</span></div>
+                          </div>
+                          <div class="dash-viral">
+                            <p class="dash-card-title">Top Reel</p>
+                            <div class="mt-[.55em] flex items-center gap-[.55em]">
+                              <span class="dash-thumb"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+                              <span><strong class="block text-[.9em] leading-tight">Hotel Seven B</strong><span class="text-[.76em] text-white/50">850K views</span></span>
+                            </div>
+                            <p class="mt-[.6em] text-[.7em] leading-snug text-white/45">One reel. 850K views. Full rooms.</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="laptop-base"><span class="laptop-notch"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee -->
+      <div class="marquee relative z-10" aria-label="What we do">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span class="marquee-item">Viral Reels</span><span class="marquee-sep" aria-hidden="true">•</span>
+            <span class="marquee-item">Cinematic Shoots</span><span class="marquee-sep" aria-hidden="true">•</span>
+            <span class="marquee-item">UGC Ads</span><span class="marquee-sep" aria-hidden="true">•</span>
+            <span class="marquee-item">Meta Ads</span><span class="marquee-sep" aria-hidden="true">•</span>
+            <span class="marquee-item">Websites</span><span class="marquee-sep" aria-hidden="true">•</span>
+            <span class="marquee-item">Branding</span><span class="marquee-sep" aria-hidden="true">•</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span class="marquee-item">Viral Reels</span><span class="marquee-sep">•</span>
+            <span class="marquee-item">Cinematic Shoots</span><span class="marquee-sep">•</span>
+            <span class="marquee-item">UGC Ads</span><span class="marquee-sep">•</span>
+            <span class="marquee-item">Meta Ads</span><span class="marquee-sep">•</span>
+            <span class="marquee-item">Websites</span><span class="marquee-sep">•</span>
+            <span class="marquee-item">Branding</span><span class="marquee-sep">•</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section id="clients" class="relative border-b border-white/[0.06] py-14 md:py-16" aria-labelledby="clients-title">
+      <div class="wrap">
+        <div class="flex items-center gap-5" data-reveal>
+          <span class="hidden h-px flex-1 bg-white/10 sm:block" aria-hidden="true"></span>
+          <h2 id="clients-title" class="text-center text-xs font-medium tracking-[0.04em] text-white/50 sm:text-sm">Trusted by <span class="font-semibold text-white">45+</span> Local Businesses</h2>
+          <span class="hidden h-px flex-1 bg-white/10 sm:block" aria-hidden="true"></span>
+        </div>
+        <div class="mt-9 flex flex-wrap items-center justify-center gap-x-10 gap-y-7 md:justify-between md:gap-x-6" data-reveal-group>
+          <span class="trust-logo logo-hotel">Hotel Seven B</span>
+          <span class="trust-logo logo-cafe">Local Cafe</span>
+          <span class="trust-logo logo-restaurant">Restaurant</span>
+          <span class="trust-logo logo-salon">Salon<span class="text-punch">.</span></span>
+          <span class="trust-logo logo-boutique">Boutique</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="results" class="section-pad relative overflow-hidden" aria-labelledby="results-title">
+      <div class="pointer-events-none absolute -left-56 top-1/4 h-[440px] w-[440px] rounded-full bg-punch/[0.07] blur-[130px]" aria-hidden="true"></div>
+      <div class="wrap relative">
+        <div class="grid items-end gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+          <div data-reveal>
+            <p class="eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>01 — The Results</p>
+            <h2 id="results-title" class="section-title mt-5">Our Results <span class="text-punch">Speak Louder</span></h2>
+          </div>
+          <p class="max-w-md text-[15px] leading-relaxed text-white/50 lg:justify-self-end" data-reveal data-delay="0.1">We do not chase likes for the sake of it. We build reels and campaigns that put your business in front of more people and turn attention into real enquiries.</p>
+        </div>
+
+        <div class="mt-12 grid gap-4 md:grid-cols-12 md:gap-5" data-reveal-group>
+          <article class="result-card result-featured md:col-span-7">
+            <div class="result-orb" aria-hidden="true"></div>
+            <div class="relative z-10 flex items-center justify-between gap-3">
+              <span class="result-tag">Total Reach</span>
+              <svg class="h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trend"/></svg>
+            </div>
+            <div class="relative z-10 mt-auto pt-10">
+              <p class="result-num"><span data-count="2.4" data-decimals="1" data-suffix="M+">2.4M+</span></p>
+              <h3 class="result-label mt-4">Total Views</h3>
+              <p class="result-desc">Across reels, ads and brand films for local businesses.</p>
+            </div>
+          </article>
+
+          <article class="result-card md:col-span-5">
+            <div class="result-glow" aria-hidden="true"></div>
+            <div class="relative z-10 flex items-start justify-between gap-3">
+              <span class="result-tag text-white/45">One Viral Reel</span>
+              <div class="result-thumb"><img src="assets/images/work-hotel.jpg" alt="Hotel Seven B reception lobby" class="h-full w-full object-cover" loading="lazy" decoding="async" /></div>
+            </div>
+            <div class="relative z-10 mt-auto pt-6">
+              <p class="result-num"><span data-count="850" data-suffix="K">850K</span></p>
+              <h3 class="result-label mt-4">1 Video = 850K Views <span class="text-white/48">for Hotel Seven B</span></h3>
+            </div>
+          </article>
+
+          <article class="result-card md:col-span-5">
+            <div class="flex items-center justify-between gap-3">
+              <span class="result-tag text-white/45">Organic Growth</span>
+              <span class="grid h-10 w-10 place-items-center rounded-xl border border-punch/25 bg-punch/10 text-punch"><svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-trend"/></svg></span>
+            </div>
+            <div class="mt-auto pt-10">
+              <p class="result-num"><span data-count="3" data-suffix="x">3x</span></p>
+              <h3 class="result-label mt-4">More Profile Visits</h3>
+              <p class="result-desc">Better hooks, better edits and a smarter posting plan.</p>
+            </div>
+          </article>
+
+          <article class="result-card md:col-span-7">
+            <div class="flex items-center justify-between gap-3">
+              <span class="result-tag text-white/45">Local Trust</span>
+              <div class="flex -space-x-3" aria-hidden="true">
+                <span class="grid h-10 w-10 place-items-center rounded-full border-2 border-[#111112] bg-punch font-display text-[11px] font-bold">H</span>
+                <span class="grid h-10 w-10 place-items-center rounded-full border-2 border-[#111112] bg-[#3b2418] font-display text-[11px] font-bold">L</span>
+                <span class="grid h-10 w-10 place-items-center rounded-full border-2 border-[#111112] bg-[#24262e] font-display text-[11px] font-bold">R</span>
+                <span class="grid h-10 w-10 place-items-center rounded-full border-2 border-[#111112] bg-[#2e2436] font-display text-[11px] font-bold">S</span>
+                <span class="grid h-10 w-10 place-items-center rounded-full border-2 border-[#111112] bg-[#1d2a25] font-display text-[10px] font-bold">+40</span>
+              </div>
+            </div>
+            <div class="mt-auto pt-10">
+              <p class="result-num"><span data-count="45" data-suffix="+">45+</span></p>
+              <h3 class="result-label mt-4">Clients Served</h3>
+              <p class="result-desc">Hotels, cafes, restaurants, salons and boutiques.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Before / After -->
+        <div class="ba-panel" data-reveal>
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-3">
+            <p class="eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>The Pixel Punch Effect</p>
+            <span class="work-tag">Hotel Seven B · One Reel</span>
+          </div>
+          <div class="relative z-10 mt-6 grid items-stretch gap-3 md:grid-cols-[1fr_auto_1fr] md:gap-5">
+            <div class="ba-box ba-before" role="group" aria-label="Before Pixel Punch: 200 Views">
+              <p class="ba-label">Before Pixel Punch:</p>
+              <p class="ba-num">200 Views</p>
+              <div class="ba-bar" aria-hidden="true"><span class="ba-fill"></span></div>
+              <p class="mt-4 text-sm leading-relaxed text-white/42">Good content. No strategy. No reach.</p>
+            </div>
+            <div class="ba-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></div>
+            <div class="ba-box ba-after" role="group" aria-label="After Pixel Punch: 850K Views">
+              <p class="ba-label">After Pixel Punch:</p>
+              <p class="ba-num">850K Views</p>
+              <div class="ba-bar" aria-hidden="true"><span class="ba-fill"></span></div>
+              <p class="mt-4 text-sm leading-relaxed text-white/60">One strong hook. One viral reel. Real bookings.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section-pad relative overflow-hidden border-y border-white/[0.06] bg-[#0c0c0e]" aria-labelledby="services-title">
+      <div class="pointer-events-none absolute -right-40 top-0 h-[480px] w-[480px] rounded-full bg-punch/[0.08] blur-[130px]" aria-hidden="true"></div>
+      <div class="wrap relative">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div data-reveal>
+            <p class="eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>02 — What We Do</p>
+            <h2 id="services-title" class="section-title mt-5">BUSINESS <span class="text-punch">SERVICES</span></h2>
+          </div>
+          <p class="max-w-md text-[15px] leading-relaxed text-white/50" data-reveal data-delay="0.1">Everything you need to look premium, post consistently and turn attention into paying customers.</p>
+        </div>
+
+        <div class="mt-12 grid gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3" data-reveal-group>
+          <article class="service-card">
+            <div class="relative z-10 flex items-start justify-between gap-3">
+              <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg></span>
+              <span class="font-display text-xs font-semibold tracking-[0.16em] text-white/20">01</span>
+            </div>
+            <h3 class="service-title relative z-10">Product Shoots</h3>
+            <p class="service-desc relative z-10">Premium photos for your menu, products and rooms. Make every detail look worth paying for.</p>
+            <div class="service-foot relative z-10">
+              <div class="service-rule"></div>
+              <p class="service-price"><small>Starting at</small> ₹4,999</p>
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block mt-5"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="relative z-10 flex items-start justify-between gap-3">
+              <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-film"/></svg></span>
+              <span class="font-display text-xs font-semibold tracking-[0.16em] text-white/20">02</span>
+            </div>
+            <h3 class="service-title relative z-10">Cinematic Videos</h3>
+            <p class="service-desc relative z-10">Movie-style brand films that make your business unforgettable. Built to look big, even on a small budget.</p>
+            <div class="service-foot relative z-10">
+              <div class="service-rule"></div>
+              <p class="service-price"><small>Starting at</small> ₹9,999</p>
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block mt-5"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="relative z-10 flex items-start justify-between gap-3">
+              <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ugc"/></svg></span>
+              <span class="font-display text-xs font-semibold tracking-[0.16em] text-white/20">03</span>
+            </div>
+            <h3 class="service-title relative z-10">UGC Ads</h3>
+            <p class="service-desc relative z-10">Real customer-style videos that feel authentic and sell. No awkward acting. Just scroll-stopping proof.</p>
+            <div class="service-foot relative z-10">
+              <div class="service-rule"></div>
+              <p class="service-price"><small>Starting at</small> ₹4,999</p>
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block mt-5"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="relative z-10 flex items-start justify-between gap-3">
+              <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reel"/></svg></span>
+              <span class="font-display text-xs font-semibold tracking-[0.16em] text-white/20">04</span>
+            </div>
+            <h3 class="service-title relative z-10">Meta POV Videos</h3>
+            <p class="service-desc relative z-10">Trending POV reels built for Instagram. Stop the scroll and turn views into walk-ins.</p>
+            <div class="service-foot relative z-10">
+              <div class="service-rule"></div>
+              <p class="service-price"><small>Starting at</small> ₹3,999</p>
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block mt-5"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="relative z-10 flex items-start justify-between gap-3">
+              <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-social"/></svg></span>
+              <span class="font-display text-xs font-semibold tracking-[0.16em] text-white/20">05</span>
+            </div>
+            <h3 class="service-title relative z-10">Facebook / Instagram Management</h3>
+            <p class="service-desc relative z-10">Daily posting, reels, stories and replies handled for you. We keep your pages active, on-brand and growing every day.</p>
+            <div class="service-foot relative z-10">
+              <div class="service-rule"></div>
+              <p class="service-price"><small>Starting at</small> ₹5,999<small style="display:inline">/month</small></p>
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block mt-5"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="relative z-10 flex items-start justify-between gap-3">
+              <span class="service-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg></span>
+              <span class="font-display text-xs font-semibold tracking-[0.16em] text-white/20">06</span>
+            </div>
+            <h3 class="service-title relative z-10">Website Development</h3>
+            <p class="service-desc relative z-10">Fast, premium websites that turn visitors into bookings. Clean design, mobile-first and built to convert.</p>
+            <div class="service-foot relative z-10">
+              <div class="service-rule"></div>
+              <p class="service-price"><small>Starting at</small> ₹9,999</p>
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm btn-block mt-5"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / PORTFOLIO -->
+    <section id="work" class="section-pad relative overflow-hidden" aria-labelledby="work-title">
+      <div class="wrap relative">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div data-reveal>
+            <p class="eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>03 — Portfolio</p>
+            <h2 id="work-title" class="section-title mt-5">Work That <span class="text-punch">Performs.</span></h2>
+          </div>
+          <p class="max-w-md text-[15px] leading-relaxed text-white/50" data-reveal data-delay="0.1">A glimpse of the hotels, restaurants and local brands we shoot, edit and grow. Every frame has one job: make people stop, look and book.</p>
+        </div>
+
+        <div class="mt-12 grid gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3" data-reveal-group>
+          <article class="work-card">
+            <img src="assets/images/work-hotel.jpg" alt="Luxury hotel reception lobby with warm lighting" loading="lazy" decoding="async" />
+            <div class="work-shade" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-2 p-4 md:p-5">
+              <span class="work-tag">Hospitality</span>
+              <span class="work-result">850K Views</span>
+            </div>
+            <div class="work-content">
+              <p class="work-cat">Hotel &amp; Hospitality</p>
+              <h3 class="work-name">Hotel Seven B</h3>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/images/work-food.jpg" alt="Indian thali with curries, rice and naan on a dark table" loading="lazy" decoding="async" />
+            <div class="work-shade" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-2 p-4 md:p-5">
+              <span class="work-tag">Food</span>
+              <span class="work-result">2x Bookings</span>
+            </div>
+            <div class="work-content">
+              <p class="work-cat">Restaurant</p>
+              <h3 class="work-name">Spice Route</h3>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/images/work-cafe.jpg" alt="Cozy cafe table with a latte and warm pendant lights" loading="lazy" decoding="async" />
+            <div class="work-shade" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-2 p-4 md:p-5">
+              <span class="work-tag">Cafe</span>
+              <span class="work-result">3x Profile Visits</span>
+            </div>
+            <div class="work-content">
+              <p class="work-cat">Coffee &amp; Community</p>
+              <h3 class="work-name">Local Cafe</h3>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/images/work-salon.jpg" alt="Premium salon styling chair facing an illuminated round mirror" loading="lazy" decoding="async" />
+            <div class="work-shade" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-2 p-4 md:p-5">
+              <span class="work-tag">Beauty</span>
+              <span class="work-result">5x Enquiries</span>
+            </div>
+            <div class="work-content">
+              <p class="work-cat">Salon</p>
+              <h3 class="work-name">The Glow Room</h3>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/images/work-boutique.jpg" alt="Upscale boutique interior with premium clothing racks" loading="lazy" decoding="async" />
+            <div class="work-shade" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-2 p-4 md:p-5">
+              <span class="work-tag">Retail</span>
+              <span class="work-result">2.5x Walk-ins</span>
+            </div>
+            <div class="work-content">
+              <p class="work-cat">Boutique</p>
+              <h3 class="work-name">Vastra Studio</h3>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <img src="assets/images/work-meeting.jpg" alt="Business owner shaking hands with the Pixel Punch team in a modern office" loading="lazy" decoding="async" />
+            <div class="work-shade" aria-hidden="true"></div>
+            <div class="absolute inset-x-0 top-0 z-10 flex items-start justify-between gap-2 p-4 md:p-5">
+              <span class="work-tag">Partnership</span>
+              <span class="work-result">+180% Reach</span>
+            </div>
+            <div class="work-content">
+              <p class="work-cat">Client Growth Meet</p>
+              <h3 class="work-name">Hotel Seven B × Pixel Punch</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos" class="section-pad relative overflow-hidden border-y border-white/[0.06] bg-[#0c0c0e]" aria-labelledby="videos-title">
+      <div class="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-punch/[0.07] blur-[130px]" aria-hidden="true"></div>
+      <div class="wrap relative">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div data-reveal>
+            <p class="eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>04 — Reels &amp; Films</p>
+            <h2 id="videos-title" class="section-title mt-5">Watch Our <span class="text-punch">Work</span></h2>
+          </div>
+          <div class="flex flex-col items-start gap-3 lg:items-end" data-reveal data-delay="0.1">
+            <p class="max-w-md text-[15px] leading-relaxed text-white/50 lg:text-right">Real reels. Real hooks. Real results. Hover to preview, or tap any reel to watch it full screen.</p>
+            <span class="work-tag"><span class="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>6 Reels · 8 Sec Each</span>
+          </div>
+        </div>
+
+        <div class="mt-12 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-6" data-reveal-group>
+          <article class="reel-card" data-video="assets/videos/hotel-room-tour.mp4" data-title="Hotel Room Tour" data-views="850K Views" data-poster="assets/images/reel-hotel.jpg">
+            <video class="reel-video" muted loop playsinline preload="metadata" poster="assets/images/reel-hotel.jpg" aria-hidden="true" tabindex="-1"><source src="assets/videos/hotel-room-tour.mp4" type="video/mp4" /></video>
+            <div class="reel-shade" aria-hidden="true"></div>
+            <div class="reel-top"><span class="reel-badge">Reel 01</span><span class="reel-badge">0:08</span></div>
+            <div class="reel-center" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></div>
+            <div class="reel-bottom">
+              <p class="reel-views">850K Views</p>
+              <h3 class="reel-title">Hotel Room Tour</h3>
+              <span class="reel-watch">Watch Reel <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <button type="button" class="reel-trigger" aria-label="Watch Hotel Room Tour reel"></button>
+          </article>
+
+          <article class="reel-card" data-video="assets/videos/food-reel.mp4" data-title="Food Reel" data-views="420K Views" data-poster="assets/images/reel-food.jpg">
+            <video class="reel-video" muted loop playsinline preload="metadata" poster="assets/images/reel-food.jpg" aria-hidden="true" tabindex="-1"><source src="assets/videos/food-reel.mp4" type="video/mp4" /></video>
+            <div class="reel-shade" aria-hidden="true"></div>
+            <div class="reel-top"><span class="reel-badge">Reel 02</span><span class="reel-badge">0:08</span></div>
+            <div class="reel-center" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></div>
+            <div class="reel-bottom">
+              <p class="reel-views">420K Views</p>
+              <h3 class="reel-title">Food Reel</h3>
+              <span class="reel-watch">Watch Reel <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <button type="button" class="reel-trigger" aria-label="Watch Food Reel"></button>
+          </article>
+
+          <article class="reel-card" data-video="assets/videos/cafe-pov.mp4" data-title="Cafe POV" data-views="260K Views" data-poster="assets/images/reel-cafe.jpg">
+            <video class="reel-video" muted loop playsinline preload="metadata" poster="assets/images/reel-cafe.jpg" aria-hidden="true" tabindex="-1"><source src="assets/videos/cafe-pov.mp4" type="video/mp4" /></video>
+            <div class="reel-shade" aria-hidden="true"></div>
+            <div class="reel-top"><span class="reel-badge">Reel 03</span><span class="reel-badge">0:08</span></div>
+            <div class="reel-center" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></div>
+            <div class="reel-bottom">
+              <p class="reel-views">260K Views</p>
+              <h3 class="reel-title">Cafe POV</h3>
+              <span class="reel-watch">Watch Reel <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <button type="button" class="reel-trigger" aria-label="Watch Cafe POV reel"></button>
+          </article>
+
+          <article class="reel-card" data-video="assets/videos/salon-transformation.mp4" data-title="Salon Transformation" data-views="180K Views" data-poster="assets/images/reel-salon-after.jpg">
+            <video class="reel-video" muted loop playsinline preload="metadata" poster="assets/images/reel-salon-after.jpg" aria-hidden="true" tabindex="-1"><source src="assets/videos/salon-transformation.mp4" type="video/mp4" /></video>
+            <div class="reel-shade" aria-hidden="true"></div>
+            <div class="reel-top"><span class="reel-badge">Reel 04</span><span class="reel-badge">0:08</span></div>
+            <div class="reel-center" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></div>
+            <div class="reel-bottom">
+              <p class="reel-views">180K Views</p>
+              <h3 class="reel-title">Salon Transformation</h3>
+              <span class="reel-watch">Watch Reel <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <button type="button" class="reel-trigger" aria-label="Watch Salon Transformation reel"></button>
+          </article>
+
+          <article class="reel-card" data-video="assets/videos/boutique-fashion.mp4" data-title="Boutique Fashion" data-views="310K Views" data-poster="assets/images/reel-boutique.jpg">
+            <video class="reel-video" muted loop playsinline preload="metadata" poster="assets/images/reel-boutique.jpg" aria-hidden="true" tabindex="-1"><source src="assets/videos/boutique-fashion.mp4" type="video/mp4" /></video>
+            <div class="reel-shade" aria-hidden="true"></div>
+            <div class="reel-top"><span class="reel-badge">Reel 05</span><span class="reel-badge">0:08</span></div>
+            <div class="reel-center" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></div>
+            <div class="reel-bottom">
+              <p class="reel-views">310K Views</p>
+              <h3 class="reel-title">Boutique Fashion</h3>
+              <span class="reel-watch">Watch Reel <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <button type="button" class="reel-trigger" aria-label="Watch Boutique Fashion reel"></button>
+          </article>
+
+          <article class="reel-card" data-video="assets/videos/client-meeting.mp4" data-title="Client Meeting" data-views="95K Views" data-poster="assets/images/reel-meeting.jpg">
+            <video class="reel-video" muted loop playsinline preload="metadata" poster="assets/images/reel-meeting.jpg" aria-hidden="true" tabindex="-1"><source src="assets/videos/client-meeting.mp4" type="video/mp4" /></video>
+            <div class="reel-shade" aria-hidden="true"></div>
+            <div class="reel-top"><span class="reel-badge">Reel 06</span><span class="reel-badge">0:08</span></div>
+            <div class="reel-center" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></div>
+            <div class="reel-bottom">
+              <p class="reel-views">95K Views</p>
+              <h3 class="reel-title">Client Meeting</h3>
+              <span class="reel-watch">Watch Reel <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span>
+            </div>
+            <button type="button" class="reel-trigger" aria-label="Watch Client Meeting reel"></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW WE WORK -->
+    <section id="process" class="section-pad relative overflow-hidden" aria-labelledby="process-title">
+      <div class="wrap relative">
+        <div class="grid items-end gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+          <div data-reveal>
+            <p class="eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>05 — How We Work</p>
+            <h2 id="process-title" class="section-title mt-5">How We <span class="text-punch">Work</span></h2>
+          </div>
+          <p class="max-w-md text-[15px] leading-relaxed text-white/50 lg:justify-self-end" data-reveal data-delay="0.1">A simple four-step system. You run your business. We make it famous online.</p>
+        </div>
+
+        <div class="steps-grid mt-12">
+          <div class="steps-line" aria-hidden="true"></div>
+          <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-4" data-reveal-group>
+            <article class="step-card">
+              <span class="step-num" aria-hidden="true">01</span>
+              <div class="step-body">
+                <h3 class="step-title">Free Meeting</h3>
+                <p class="step-desc">A quick call to understand your business, your customers and your goals. No jargon. No pressure.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <span class="step-num" aria-hidden="true">02</span>
+              <div class="step-body">
+                <h3 class="step-title">Shoot &amp; Content Plan</h3>
+                <p class="step-desc">We plan the shoot, write the hooks and build a content calendar around your brand.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <span class="step-num" aria-hidden="true">03</span>
+              <div class="step-body">
+                <h3 class="step-title">Viral Content Posting</h3>
+                <p class="step-desc">We shoot, edit and post scroll-stopping reels and posts at the right time for your audience.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <span class="step-num" aria-hidden="true">04</span>
+              <div class="step-body">
+                <h3 class="step-title">Monthly Growth Report</h3>
+                <p class="step-desc">Every month you get clear numbers: views, reach, enquiries and what we will do next.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section-pad relative overflow-hidden border-y border-white/[0.06] bg-[#0c0c0e]" aria-labelledby="pricing-title">
+      <div class="pointer-events-none absolute left-1/2 top-1/4 h-[520px] w-[760px] -translate-x-1/2 rounded-full bg-punch/[0.08] blur-[140px]" aria-hidden="true"></div>
+      <div class="wrap relative">
+        <div class="mx-auto max-w-2xl text-center" data-reveal>
+          <p class="eyebrow justify-center"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>06 — Pricing</p>
+          <h2 id="pricing-title" class="section-title mt-5">Pricing <span class="text-punch">Plans</span></h2>
+          <p class="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-white/50">Clear plans. No hidden charges. Pick the plan that fits, and we start with your free meeting.</p>
+        </div>
+
+        <div class="mx-auto mt-12 grid max-w-md gap-9 lg:mt-16 lg:max-w-none lg:grid-cols-3 lg:gap-5" data-reveal-group>
+          <article class="price-card">
+            <p class="font-display text-lg font-semibold tracking-[-.02em]">Starter</p>
+            <p class="mt-2 text-sm text-white/45">For local businesses ready to show up online.</p>
+            <div class="mt-6 flex items-end gap-1.5">
+              <span class="price-amount">₹4,999</span><span class="price-period mb-1.5">/month</span>
+            </div>
+            <ul class="mt-7 space-y-3.5 border-t border-white/10 pt-7 text-left">
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>8 Reels</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>12 Posts</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Basic Management</li>
+            </ul>
+            <div class="mt-auto pt-9">
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Get Started on WhatsApp</a>
+            </div>
+          </article>
+
+          <article class="price-card is-popular">
+            <span class="price-badge">Most Popular</span>
+            <p class="font-display text-lg font-semibold tracking-[-.02em]">Growth</p>
+            <p class="mt-2 text-sm text-white/50">For brands ready to turn views into bookings.</p>
+            <div class="mt-6 flex items-end gap-1.5">
+              <span class="price-amount">₹9,999</span><span class="price-period mb-1.5">/month</span>
+            </div>
+            <ul class="mt-7 space-y-3.5 border-t border-white/10 pt-7 text-left">
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>15 Reels</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Cinematic Shoot</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Ads Setup</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Website</li>
+            </ul>
+            <div class="mt-auto pt-9">
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Book Free Meeting</a>
+            </div>
+          </article>
+
+          <article class="price-card">
+            <p class="font-display text-lg font-semibold tracking-[-.02em]">Premium</p>
+            <p class="mt-2 text-sm text-white/45">For businesses that want us to run the full growth engine.</p>
+            <div class="mt-6 flex items-end gap-1.5">
+              <span class="price-amount">₹19,999</span><span class="price-period mb-1.5">/month</span>
+            </div>
+            <ul class="mt-7 space-y-3.5 border-t border-white/10 pt-7 text-left">
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Full Management</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Website</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Ads</li>
+              <li class="price-feature"><span class="price-check"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Monthly Shoot</li>
+            </ul>
+            <div class="mt-auto pt-9">
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Go Premium on WhatsApp</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="mt-10 text-center text-sm text-white/45" data-reveal>Need a custom plan? <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="font-semibold text-punch underline-offset-4 hover:underline">Talk to us on WhatsApp →</a></p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="relative pb-[clamp(4.5rem,9vw,8rem)] pt-2" aria-labelledby="testimonial-title">
+      <div class="wrap">
+        <div class="testimonial-card" data-reveal>
+          <span class="testimonial-mark" aria-hidden="true">“</span>
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-4">
+            <p class="eyebrow"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>Client Story</p>
+            <div class="flex items-center gap-1.5 text-punch" role="img" aria-label="5 out of 5 stars">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+              <svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+            </div>
+          </div>
+          <h2 id="testimonial-title" class="sr-only">What Hotel Seven B says about Pixel Punch</h2>
+          <blockquote class="testimonial-quote mt-8">
+            “Pixel Punch ne hamare liye ek video banaya jo viral ho gaya. Ab bookings badh gayi hai. Highly Recommended.”
+          </blockquote>
+          <div class="relative z-10 mt-9 flex flex-wrap items-center gap-4">
+            <span class="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-gradient-to-br from-punch to-[#7c130d] font-display text-lg font-bold" aria-hidden="true">H</span>
+            <div>
+              <p class="font-display text-base font-semibold tracking-[-.01em]">Owner, Hotel Seven B</p>
+              <p class="mt-1 text-sm text-white/45">Hospitality · Viral Reel Client</p>
+            </div>
+            <span class="ml-auto hidden items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-white/55 sm:inline-flex">
+              <span class="grid h-4 w-4 place-items-center rounded-full bg-punch text-white"><svg class="h-2.5 w-2.5" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span>Verified Client
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="contact" class="relative pb-[clamp(4rem,8vw,6.5rem)]" aria-labelledby="cta-title">
+      <div class="wrap">
+        <div class="cta-panel" data-reveal>
+          <div class="relative z-10 mx-auto max-w-5xl">
+            <p class="eyebrow justify-center"><span class="inline-block h-1.5 w-1.5 rounded-full bg-punch"></span>Let's Make It Viral</p>
+            <h2 id="cta-title" class="cta-title mt-6">Your Next Customer Is Scrolling <span class="text-gradient-punch">Instagram</span> Right Now.</h2>
+            <p class="mx-auto mt-6 max-w-xl text-[15px] leading-relaxed text-white/55">One free meeting is all it takes to see how we can turn your scrolls into customers.</p>
+            <div class="mt-9 flex justify-center">
+              <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="btn btn-primary !px-7 !py-4 text-[15px]"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>Book Your Free Meeting on WhatsApp</a>
+            </div>
+            <p class="mt-5 text-[13px] text-white/45">Free meeting · No pressure · No jargon</p>
+            <p class="mt-2 text-[13px] text-white/45">Or WhatsApp us at <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="font-medium text-white/75 underline decoration-white/25 underline-offset-4 transition-colors hover:text-punch">+91 95803 76622</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative border-t border-white/10 bg-[#070707] pb-8 pt-16">
+    <div class="wrap">
+      <div class="grid gap-12 lg:grid-cols-12 lg:gap-8">
+        <div class="lg:col-span-4">
+          <a href="#home" class="group inline-flex items-center gap-2.5" aria-label="Pixel Punch home">
+            <svg class="h-9 w-9 transition-transform duration-300 group-hover:-rotate-6" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#FF2D20"/><path d="M9 9h10v5h-5v5H9V9Zm12 0h10v10h-5v-5h-5V9ZM9 20h10v11h-5v-6H9v-5Zm12 1h10v10h-5v-5h-5v-5Z" fill="#0A0A0A"/><rect x="17" y="17" width="6" height="6" fill="#fff"/></svg>
+            <span class="font-display text-[20px] font-extrabold leading-none tracking-[-0.035em] text-white">PIXEL <span class="text-punch">PUNCH</span></span>
+          </a>
+          <p class="mt-6 font-display text-xl font-semibold tracking-[-.025em] text-white">We Make Local Brands Go Viral.</p>
+          <p class="mt-3 max-w-sm text-sm leading-relaxed text-white/45">A digital marketing agency for hotels, restaurants and local brands that want to be seen, remembered and booked.</p>
+          <div class="mt-6 flex items-center gap-3">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Pixel Punch on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Pixel Punch on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-yt"/></svg></a>
+            <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Pixel Punch on WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg></a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="font-display text-sm font-semibold uppercase tracking-[0.14em] text-white">Services</h3>
+          <ul class="mt-5 space-y-3">
+            <li><a class="footer-link" href="#services">Product Shoots</a></li>
+            <li><a class="footer-link" href="#services">Cinematic Videos</a></li>
+            <li><a class="footer-link" href="#services">UGC Ads</a></li>
+            <li><a class="footer-link" href="#services">Meta POV Videos</a></li>
+            <li><a class="footer-link" href="#services">Facebook / Instagram Management</a></li>
+            <li><a class="footer-link" href="#services">Website Development</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-display text-sm font-semibold uppercase tracking-[0.14em] text-white">Explore</h3>
+          <ul class="mt-5 space-y-3">
+            <li><a class="footer-link" href="#results">Results</a></li>
+            <li><a class="footer-link" href="#work">Work</a></li>
+            <li><a class="footer-link" href="#videos">Videos</a></li>
+            <li><a class="footer-link" href="#pricing">Pricing</a></li>
+            <li><a class="footer-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="font-display text-sm font-semibold uppercase tracking-[0.14em] text-white">Contact</h3>
+          <ul class="mt-5 space-y-3">
+            <li><a class="footer-link" href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer">WhatsApp: +91 95803 76622</a></li>
+            <li><a class="footer-link" href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer">Book a free meeting</a></li>
+            <li><span class="footer-link">India · Serving local brands everywhere</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-14 flex flex-col gap-3 border-t border-white/10 pt-6 text-[13px] text-white/38 sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Pixel Punch. All rights reserved.</p>
+        <p>Made in India. Built to go viral.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/919580376622?text=Hi%20Pixel%20Punch!%20I%20want%20to%20grow%20my%20business%20on%20Instagram" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Chat with Pixel Punch on WhatsApp">
+    <span class="wa-label" aria-hidden="true">Chat with us on WhatsApp</span>
+    <svg viewBox="0 0 448 512" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- REEL PLAYER MODAL -->
+  <div id="reelModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="reelModalTitle">
+    <div class="modal-backdrop" id="reelBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-screen">
+        <button id="reelClose" type="button" class="modal-close" aria-label="Close reel player"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg></button>
+        <video id="reelVideo" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="mt-3 flex items-center justify-between gap-4 px-1">
+        <h2 id="reelModalTitle" class="font-display text-lg font-semibold tracking-tight">Reel</h2>
+        <span id="reelModalViews" class="shrink-0 rounded-full bg-punch/15 px-3 py-1.5 text-xs font-semibold text-[#ff7b6f]">Views</span>
+      </div>
+      <p class="mt-1 px-1 text-xs text-white/40">Pixel Punch · Reel</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script>
+    (() => {
+      'use strict';
+
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const hasGSAP = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
+      const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      let lenis = null;
+
+      /* ---------- Smooth scrolling: Lenis + GSAP ticker ---------- */
+      if (hasGSAP) gsap.registerPlugin(ScrollTrigger);
+
+      if (typeof window.Lenis !== 'undefined' && !prefersReduced) {
+        lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 0.95, smoothWheel: true });
+        if (hasGSAP) {
+          lenis.on('scroll', ScrollTrigger.update);
+          gsap.ticker.add((time) => lenis.raf(time * 1000));
+          gsap.ticker.lagSmoothing(0);
+        } else {
+          const raf = (time) => { lenis.raf(time); requestAnimationFrame(raf); };
+          requestAnimationFrame(raf);
+        }
+      }
+
+      /* ---------- Navbar scroll state ---------- */
+      const navbar = document.getElementById('navbar');
+      const setNavState = () => navbar.classList.toggle('is-scrolled', (window.scrollY || 0) > 24);
+      setNavState();
+      window.addEventListener('scroll', setNavState, { passive: true });
+      if (lenis) lenis.on('scroll', setNavState);
+
+      /* ---------- Mobile menu ---------- */
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuBtn = document.getElementById('menuBtn');
+      const menuClose = document.getElementById('menuClose');
+      const menuIsOpen = () => mobileMenu.classList.contains('is-open');
+
+      function openMenu() {
+        mobileMenu.classList.add('is-open');
+        mobileMenu.setAttribute('aria-hidden', 'false');
+        menuBtn.setAttribute('aria-expanded', 'true');
+        document.body.classList.add('menu-open');
+        if (lenis) lenis.stop();
+        if (hasGSAP && !prefersReduced) {
+          gsap.fromTo(mobileMenu.querySelectorAll('.mobile-link'), { y: 24, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.5, stagger: 0.05, delay: 0.08, ease: 'power2.out', overwrite: true });
+        }
+        window.setTimeout(() => menuClose.focus({ preventScroll: true }), 80);
+      }
+
+      function closeMenu(returnFocus = true) {
+        if (!menuIsOpen()) return;
+        mobileMenu.classList.remove('is-open');
+        mobileMenu.setAttribute('aria-hidden', 'true');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-open');
+        if (lenis && !document.body.classList.contains('modal-open')) lenis.start();
+        if (returnFocus) menuBtn.focus({ preventScroll: true });
+      }
+
+      menuBtn.addEventListener('click', openMenu);
+      menuClose.addEventListener('click', () => closeMenu());
+      mobileMenu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => closeMenu(false)));
+
+      /* ---------- Smooth anchor scrolling ---------- */
+      document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (event) => {
+          const hash = link.getAttribute('href');
+          if (!hash || hash === '#') return;
+          const target = document.querySelector(hash);
+          if (!target) return;
+          event.preventDefault();
+          closeMenu(false);
+          const offset = hash === '#home' ? 0 : -84;
+          if (lenis) {
+            lenis.scrollTo(target, { offset, duration: 1.15, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)) });
+          } else {
+            target.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+          }
+          if (window.history && window.history.replaceState) window.history.replaceState(null, '', hash);
+        });
+      });
+
+      /* ---------- Active nav link ---------- */
+      const spyLinks = Array.from(document.querySelectorAll('.nav-link[data-nav]'));
+      const spySections = spyLinks.map((link) => document.getElementById(link.dataset.nav)).filter(Boolean);
+      if ('IntersectionObserver' in window && spySections.length) {
+        const visibleSections = new Set();
+        const spy = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) visibleSections.add(entry.target.id);
+            else visibleSections.delete(entry.target.id);
+          });
+          const current = spySections.find((section) => visibleSections.has(section.id));
+          const activeId = current ? current.id : null;
+          spyLinks.forEach((link) => link.classList.toggle('is-active', link.dataset.nav === activeId));
+        }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+        spySections.forEach((section) => spy.observe(section));
+      }
+
+      /* ---------- Reel hover preview ---------- */
+      document.querySelectorAll('.reel-card').forEach((card) => {
+        const video = card.querySelector('.reel-video');
+        if (!video) return;
+        const startPreview = () => {
+          if (!canHover) return;
+          const attempt = video.play();
+          if (attempt && typeof attempt.catch === 'function') attempt.catch(() => {});
+          card.classList.add('is-playing');
+        };
+        const stopPreview = () => {
+          if (!canHover) return;
+          video.pause();
+          try { video.currentTime = 0; } catch (error) { /* ignore */ }
+          card.classList.remove('is-playing');
+        };
+        card.addEventListener('mouseenter', startPreview);
+        card.addEventListener('mouseleave', stopPreview);
+        card.addEventListener('focusin', startPreview);
+        card.addEventListener('focusout', stopPreview);
+      });
+
+      /* ---------- Reel player modal ---------- */
+      const modal = document.getElementById('reelModal');
+      const modalBackdrop = document.getElementById('reelBackdrop');
+      const modalClose = document.getElementById('reelClose');
+      const reelVideo = document.getElementById('reelVideo');
+      const reelModalTitle = document.getElementById('reelModalTitle');
+      const reelModalViews = document.getElementById('reelModalViews');
+      let lastReelTrigger = null;
+      const modalIsOpen = () => modal.classList.contains('is-open');
+
+      function openModal(card, trigger) {
+        if (!card) return;
+        lastReelTrigger = trigger || null;
+        reelModalTitle.textContent = card.dataset.title || 'Reel';
+        reelModalViews.textContent = card.dataset.views || '';
+        reelVideo.poster = card.dataset.poster || '';
+        reelVideo.src = card.dataset.video || '';
+        reelVideo.load();
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        if (lenis) lenis.stop();
+        const attempt = reelVideo.play();
+        if (attempt && typeof attempt.catch === 'function') attempt.catch(() => {});
+        window.setTimeout(() => modalClose.focus({ preventScroll: true }), 60);
+      }
+
+      function closeModal() {
+        if (!modalIsOpen()) return;
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        reelVideo.pause();
+        reelVideo.removeAttribute('src');
+        reelVideo.load();
+        document.body.classList.remove('modal-open');
+        if (lenis && !menuIsOpen()) lenis.start();
+        if (lastReelTrigger) lastReelTrigger.focus({ preventScroll: true });
+      }
+
+      document.querySelectorAll('.reel-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => openModal(trigger.closest('.reel-card'), trigger));
+      });
+      modalClose.addEventListener('click', closeModal);
+      modalBackdrop.addEventListener('click', closeModal);
+      modal.addEventListener('click', (event) => { if (event.target === modal) closeModal(); });
+      modal.addEventListener('keydown', (event) => {
+        if (event.key !== 'Tab') return;
+        const focusable = Array.from(modal.querySelectorAll('button, video[controls], [href]')).filter((el) => !el.disabled && el.offsetParent !== null);
+        if (!focusable.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          if (modalIsOpen()) closeModal();
+          else if (menuIsOpen()) closeMenu();
+        }
+      });
+
+      /* ---------- Service card spotlight ---------- */
+      if (canHover) {
+        document.querySelectorAll('.service-card').forEach((card) => {
+          card.addEventListener('pointermove', (event) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+            card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+          });
+        });
+      }
+
+      /* ---------- GSAP animations ---------- */
+      if (hasGSAP && !prefersReduced) {
+        // Hero entrance
+        const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' }, delay: 0.05 });
+        heroTl
+          .from('#navbar', { y: -28, autoAlpha: 0, duration: 0.7 })
+          .from('.hero-eyebrow', { y: 18, autoAlpha: 0, duration: 0.5 }, '-=0.35')
+          .from('.hero-title-soft', { y: 20, autoAlpha: 0, duration: 0.55 }, '-=0.25')
+          .from('.hero-line', { yPercent: 112, duration: 0.95, stagger: 0.08 }, '-=0.25')
+          .from('.hero-sub, .hero-actions, .hero-proof', { y: 26, autoAlpha: 0, duration: 0.7, stagger: 0.1 }, '-=0.55')
+          .from('.laptop', { x: 46, autoAlpha: 0, scale: 0.95, duration: 1.05 }, '-=0.95')
+          .from('.float-chip', { autoAlpha: 0, y: 14, scale: 0.92, duration: 0.5, stagger: 0.1 }, '-=0.45');
+
+        // Gentle floating chips
+        gsap.to('.chip-a', { y: -10, duration: 2.8, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 1.8 });
+        gsap.to('.chip-b', { y: 10, duration: 3.2, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 2.0 });
+
+        // Fade-up reveals
+        gsap.utils.toArray('[data-reveal]').forEach((el) => {
+          gsap.fromTo(el, { y: 38, autoAlpha: 0 }, {
+            y: 0, autoAlpha: 1, duration: 0.9, ease: 'power3.out', delay: parseFloat(el.dataset.delay || 0),
+            scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+          });
+        });
+
+        // Staggered groups
+        gsap.utils.toArray('[data-reveal-group]').forEach((group) => {
+          gsap.fromTo(group.children, { y: 42, autoAlpha: 0 }, {
+            y: 0, autoAlpha: 1, duration: 0.85, stagger: 0.08, ease: 'power3.out',
+            scrollTrigger: { trigger: group, start: 'top 85%', once: true }
+          });
+        });
+
+        // Animated result numbers
+        gsap.utils.toArray('[data-count]').forEach((el) => {
+          const target = parseFloat(el.dataset.count);
+          const decimals = parseInt(el.dataset.decimals || '0', 10);
+          const suffix = el.dataset.suffix || '';
+          const state = { value: 0 };
+          el.textContent = (0).toFixed(decimals) + suffix;
+          ScrollTrigger.create({
+            trigger: el, start: 'top 88%', once: true,
+            onEnter: () => {
+              gsap.to(state, {
+                value: target, duration: 1.9, ease: 'power2.out',
+                onUpdate: () => { el.textContent = state.value.toFixed(decimals) + suffix; },
+                onComplete: () => { el.textContent = target.toFixed(decimals) + suffix; }
+              });
+            }
+          });
+        });
+
+        // Before / after bars
+        const baPanel = document.querySelector('.ba-panel');
+        if (baPanel) {
+          const fills = baPanel.querySelectorAll('.ba-fill');
+          gsap.set(fills, { scaleX: 0 });
+          ScrollTrigger.create({
+            trigger: baPanel, start: 'top 80%', once: true,
+            onEnter: () => gsap.to(fills, { scaleX: 1, duration: 1.5, ease: 'power3.out', stagger: 0.12, delay: 0.15 })
+          });
+        }
+
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => ScrollTrigger.refresh());
+        window.addEventListener('load', () => ScrollTrigger.refresh());
+        window.setTimeout(() => ScrollTrigger.refresh(), 700);
+      }
+    })();
+  </script>
+</body>
+</html>
